@@ -30,3 +30,13 @@ flowchart LR
 | **Hardening Audit** | **Bash** | Checks SSH, firewall, users and base updates / Verifica SSH, firewall, usuarios y actualizaciones base | scripts/linux_hardening_audit.sh |
 | **PostgreSQL Backup & Verify** | **Bash/Python** | Generates compressed backup, SHA-256 and validates integrity / Genera respaldo comprimido, SHA-256 y valida integridad | scripts/postgres_backup_verify.sh |
 | **Service Health Check** | **Python** | Monitor HTTP/HTTPS endpoints with timeout and JSON output / Monitorea endpoints HTTP/HTTPS con timeout y salida JSON | scripts/service_health_check.py |
+
+
+**Documentación técnica / Technical Docs (EN/ES)**
+
+    [docs/01-automation-and-idempotency.md](https://github.com/melchor2020/python-devops-toolkit/docs/01-automation-and-idempotency.md) — Idempotent scripting patterns for safe production operations.
+
+    [docs/02-backup-dr-verification.md](https://github.com/melchor2020/python-devops-toolkit/docs/02-backup-dr-verification.md) — Backup integrity, RTO/RPO 
+    verification, and restore drills.
+
+**Autor / Author:** Melchor Armando Morales García — LinkedIn | GitHub
