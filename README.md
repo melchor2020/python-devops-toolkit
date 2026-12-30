@@ -1,4 +1,4 @@
-# sre-linux-automation-toolkit
+# python-devops-toolkit / sre-linux-automation-toolkit
 
 [![Linux](https://img.shields.io/badge/Linux-Production%20Ready-FCC624?style=for-the-badge&logo=linux&logoColor=black)](#)
 [![Bash](https://img.shields.io/badge/Bash-Shell%20Scripting-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)](#)
@@ -21,3 +21,12 @@ flowchart LR
     Audit --> Report[JSON / Log Report]
     Backup --> Verify[Checksum & Restore Test]
     Health --> Alert[Webhook / Incident Alert]
+```
+
+## Scripts incluidos / Included Scripts (ES / EN)
+
+| Script | Language/lenguaje | Purpose/propósito | File/Archivo |
+| :--- | :--- | :--- | :--- |
+| **Hardening Audit** | **Bash** | Checks SSH, firewall, users and base updates / Verifica SSH, firewall, usuarios y actualizaciones base | scripts/linux_hardening_audit.sh |
+| **PostgreSQL Backup & Verify** | **Bash/Python** | Generates compressed backup, SHA-256 and validates integrity / Genera respaldo comprimido, SHA-256 y valida integridad | scripts/postgres_backup_verify.sh |
+| **Service Health Check** | **Python** | Monitor HTTP/HTTPS endpoints with timeout and JSON output / Monitorea endpoints HTTP/HTTPS con timeout y salida JSON | scripts/service_health_check.py |
