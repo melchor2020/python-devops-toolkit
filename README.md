@@ -34,9 +34,8 @@ flowchart LR
 
 **Documentación técnica / Technical Docs (EN/ES)**
 
-    [docs/01-automation-and-idempotency.md](https://github.com/melchor2020/python-devops-toolkit/docs/01-automation-and-idempotency.md) — Idempotent scripting patterns for safe production operations.
+    docs/01-automation-and-idempotency.md — Idempotent scripting patterns for safe production operations.
 
-    [docs/02-backup-dr-verification.md](https://github.com/melchor2020/python-devops-toolkit/docs/02-backup-dr-verification.md) — Backup integrity, RTO/RPO 
-    verification, and restore drills.
+    docs/02-backup-dr-verification.md — Backup integrity, RTO/RPO verification, and restore drills.
 
 **Autor / Author:** Melchor Armando Morales García — LinkedIn | GitHub
